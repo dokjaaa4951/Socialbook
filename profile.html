@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SocialBook · Profil</title>
+  <link rel="icon" href="assets/icons/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="navbar"></header>
+  <main class="page profile-page">
+    <section class="profile-head card" aria-label="Profil">
+      <img class="cover" src="assets/images/cover.webp" alt="Sinar matahari di puncak pegunungan">
+      <div class="identity">
+        <img class="portrait" src="assets/images/agil.webp" alt="Agil Miswary">
+        <div>
+          <h1 data-name></h1>
+          <p id="bio"></p>
+          <small id="friend-count"></small>
+        </div>
+        <button class="primary" id="edit-profile">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#pencil"></use></svg>
+          Edit profil
+        </button>
+      </div>
+      <nav class="tabs" aria-label="Bagian profil">
+        <a href="#posts">Postingan</a>
+        <a href="#about">Tentang</a>
+        <a href="#friends">Teman</a>
+        <a href="#photos">Foto</a>
+      </nav>
+    </section>
+    <div class="profile-layout">
+      <div id="profile-info"></div>
+      <div id="posts">
+        <section class="composer card" aria-label="Buat postingan"></section>
+        <section id="feed" aria-label="Postingan saya"></section>
+        <button class="load-more" hidden>Muat lainnya</button>
+      </div>
+    </div>
+    <footer>© 2026 SocialBook · Proyek pembelajaran</footer>
+  </main>
+  <dialog aria-labelledby="dialog-title"></dialog>
+  <div class="toast" role="status"></div>
+</body>
+</html>

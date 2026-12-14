@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SocialBook · Beranda</title>
+  <link rel="icon" href="assets/icons/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="navbar"></header>
+  <div class="page home-layout">
+    <aside class="sidebar" aria-label="Navigasi">
+      <nav id="side-nav" aria-label="Jelajahi"></nav>
+      <section class="shortcuts">
+        <h2>Pintasan Anda</h2>
+        <div id="groups"></div>
+      </section>
+    </aside>
+    <main>
+      <h1 class="sr-only">Beranda SocialBook</h1>
+      <section class="stories" aria-label="Cerita"></section>
+      <section class="composer card" aria-label="Buat postingan"></section>
+      <section id="feed" aria-label="Beranda"></section>
+      <button class="load-more" hidden>Muat lainnya</button>
+      <footer>© 2026 SocialBook · Proyek pembelajaran</footer>
+    </main>
+    <aside class="right-panel card" aria-label="Komunitas">
+      <section>
+        <div class="row">
+          <h2>Acara</h2>
+          <button class="link" data-action="events">Lihat semua</button>
+        </div>
+        <div id="events"></div>
+      </section>
+      <section>
+        <div class="row">
+          <h2>Obrolan</h2>
+          <button class="icon-btn" aria-label="Cari kontak" aria-expanded="false" data-action="contacts">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#search"></use></svg>
+          </button>
+        </div>
+        <input hidden id="contact-search" type="search" placeholder="Cari kontak" aria-label="Cari kontak">
+        <div id="contacts"></div>
+      </section>
+    </aside>
+  </div>
+  <dialog aria-labelledby="dialog-title"></dialog>
+  <div class="toast" role="status"></div>
+</body>
+</html>

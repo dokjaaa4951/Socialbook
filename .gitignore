@@ -1,0 +1,14 @@
+# Pengaturan editor lokal
+.vscode/
+.idea/
+
+# Berkas sistem dan log
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+
+# Konfigurasi lokal
+.env
+.env.*
+!.env.example

@@ -1,0 +1,82 @@
+@media (max-width: 1199px) {
+  :root { --pad: 16px; --gap: 15px; }
+  .page { width: 95%; }
+  .home-layout { grid-template-columns: 20% minmax(0, 1fr) 25%; gap: 1.7%; }
+  .bar { gap: 15px; }
+  .bar nav { margin-left: 16px; }
+  .sidebar :is(button, a) { padding-inline: 6px; gap: 10px; font-size: 14px; }
+  .stories { gap: 9px; }
+  .story b { font-size: 12px; }
+  .composer-actions button { font-size: 13px; gap: 6px; }
+  .event { gap: 10px; }
+  .event h3 { font-size: 13px; }
+  .date { width: 64px; }
+}
+
+@media (max-width: 1023px) {
+  :root { --bar: 62px; }
+  .home-layout { grid-template-columns: 24% minmax(0, 1fr); gap: 2.5%; margin-top: 18px; }
+  .right-panel { display: none; }
+  .bar { gap: 10px; }
+  .brand { font-size: 23px; }
+  .brand span { font-size: 24px; width: 29px; height: 30px; }
+  .bar nav { margin-left: 0; gap: 0; }
+  .bar nav > * { width: 48px; }
+  .bar nav .icon { width: 22px; }
+  .account .icon { display: none; }
+  .profile-layout { grid-template-columns: 30% minmax(0, 1fr); }
+  .identity { gap: 12px; padding: 15px; }
+  .composer-actions button { font-size: 12px; }
+}
+
+@media (max-width: 767px) {
+  :root { --bar: 109px; --gap: 12px; --radius: 12px; --pad: 15px; }
+  .page { width: min(96%, 610px); }
+  .bar { flex-wrap: wrap; align-content: center; gap: 6px; }
+  .bar nav, .sidebar { display: none; }
+  .mobile-nav { display: flex; color: white; }
+  .bell { margin-left: auto; }
+  .bell, .mobile-nav { width: 42px; height: 42px; }
+  .account .avatar { width: 37px; height: 37px; }
+  .account { min-height: 42px; min-width: 42px; }
+  .search { order: 1; width: 100%; height: 39px; }
+  .search input, input, textarea, .stack input, .stack textarea { font-size: 16px; }
+  .search button { width: 40px; margin-right: -10px; }
+  .home-layout, .profile-layout { display: block; margin-top: var(--gap); }
+  .stories { gap: 8px; }
+  .story { height: clamp(142px, 31vw, 185px); aspect-ratio: auto; }
+  .story .avatar { width: 33px; height: 33px; padding: 1px; top: 7px; left: 6px; }
+  .story b { font-size: 12px; bottom: 8px; line-height: 1.2; }
+  .create span { width: 31px; height: 31px; bottom: 39px; }
+  .create .icon { width: 20px; }
+  .prompt button, .post-text { font-size: 14px; }
+  .composer-actions button, .post-actions button { min-height: 45px; font-size: 13px; }
+  .profile-page { margin-top: 12px; }
+  .portrait { width: 110px; height: 110px; }
+  .identity { flex-direction: column; text-align: center; gap: 6px; }
+  .identity h1 { font-size: 22px; }
+  .identity button { margin: 6px auto 0; }
+  .tabs { padding: 0; }
+  .tabs a { flex: 1; text-align: center; font-size: 14px; padding: 14px 0; }
+  .profile-layout:has(#posts:not([hidden])) #profile-info { display: none; }
+  .event .link { min-height: 38px; }
+  .icon-btn { width: 42px; height: 42px; }
+}
+
+@media (max-width: 520px) {
+  :root { --pad: 13px; }
+  .stories { gap: 6px; }
+  .story { border-radius: 10px; }
+  .story b { font-size: 11px; padding: 0 2px; }
+  .composer-actions button { flex-direction: column; gap: 4px; font-size: 11px; }
+  .composer-actions .icon { width: 21px; height: 21px; }
+  .post-actions button { gap: 5px; font-size: 12px; }
+  .post-actions .icon { width: 18px; height: 18px; }
+  .post-head h2 { font-size: 15px; }
+  .post-head small, .stats { font-size: 12px; }
+  .post-head, .prompt { gap: 9px; }
+  .stats { gap: 9px; }
+  .stats button { min-height: 42px; }
+  .avatar { width: 39px; height: 39px; }
+  .post-text { margin: 11px 0; }
+}
